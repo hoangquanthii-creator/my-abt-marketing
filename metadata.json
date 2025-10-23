@@ -1,0 +1,7 @@
+{
+  "name": "Trợ lý Marketing AI",
+  "description": "Một ứng dụng trợ lý marketing sử dụng Gemini để giúp tạo nội dung, hình ảnh và video cho các chiến dịch của bạn.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
